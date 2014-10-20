@@ -76,3 +76,4 @@ What should be found in a results
 
 
 
+All results should be gathered within a ModelAnalysis /ResultAnalysis class
