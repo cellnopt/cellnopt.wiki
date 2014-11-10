@@ -1,10 +1,4 @@
-.. html:: 
 
-    <head>
-    <script type="text/javascript"
-            src="http://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML">
-    </script>
-    </head>
 
 :data: :math:`X_{c,e,t}` 
 
@@ -13,5 +7,5 @@
 - s for species
 - t for time
 
-\\\\[ \sum_{x=0}^n f(x) \\\\]
+
 
