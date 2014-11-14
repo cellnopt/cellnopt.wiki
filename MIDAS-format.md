@@ -7,3 +7,9 @@ See http://www.cellnopt.org/doc/cnodocs/midas.html
 - comments with a #
 - change header. accepts old format if possible but split TRs into Name:, Stimuli:, Inhibitors:, Time: Species:
 - if not provided, values are set to NA in species and 0 in Stimuli and Inhibitors.
+
+# time 0 . How is it handled 
+- if no time zero ?
+- if time zero
+    - match exactly the time1
+    - contains only times with no stimuli --> requires to fill the time 0 matrix.
