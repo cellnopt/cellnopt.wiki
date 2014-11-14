@@ -1,0 +1,28 @@
+Strategies for graphviz layouts inside CNOGraph
+##################################################
+
+None
+=======
+
+:advantage: robust and works all the time
+:drawbacks: * no constraints on the layout at all. 
+    * stimuli are not necessarily on top
+    * readouts without output are not necessarily aligned either
+
+Named **cno**
+===========
+* Set a constraint on stimuli and order them alphabetically.
+* set a constraint on readouts without successors and order alpha
+
+:advantage: top and bottom nodes are always is the same order
+:drawbacks: * other species do have have same layout
+ 
+
+Named  **same**
+==================
+* Set a constraint on stimuli and order them alphabetically.
+* set a constraint on readouts without successors and order alpha
+* set a constraint on all species with same rank and order alpha
+
+:advantage: on each rank always same order
+:drawbacks: since there are lots of constraints, may fail to generate the layout
