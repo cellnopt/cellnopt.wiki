@@ -9,7 +9,7 @@ See http://www.cellnopt.org/doc/cnodocs/midas.html
 - if not provided, values are set to NA in species and 0 in Stimuli and Inhibitors.
 
 # time 0 . How is it handled 
-- if no time zero ?
+- if no time zero ? --> copy time1 into time0 and set all values to 0
 - if time zero
     - match exactly the time1
     - contains only times with no stimuli --> requires to fill the time 0 matrix.
