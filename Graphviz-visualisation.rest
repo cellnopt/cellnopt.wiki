@@ -9,6 +9,17 @@ None
     * stimuli are not necessarily on top
     * readouts without output are not necessarily aligned either
 
+
+Named **cnor**
+===========
+* Set a constraint on stimuli and no alphabetically
+* set a constraint on readouts without successors and order alpha
+
+:advantage: * top and bottom nodes have same rank
+    * layout is always the same because the dot file is hard coded given the same list of nodes
+:drawbacks: * other species do have have same layout
+    * ordering on a given rank is random 
+
 Named **cno**
 ===========
 * Set a constraint on stimuli and order them alphabetically.
@@ -17,6 +28,8 @@ Named **cno**
 :advantage: top and bottom nodes are always is the same order
 :drawbacks: * other species do have have same layout
  
+
+
 
 Named  **same**
 ==================
