@@ -15,4 +15,7 @@ Under Fedora, remove your existing graphviz packages, fetch the rpm from graphvi
 sudo yum install  ann-devel.x86_64 ann-libs.x86_64     
 sudo rpm -ivh graphviz-libs-2.38.0-1.fc19.x86_64.rpm 
 sudo rpm -ivh graphviz-plugins-core-2.38.0-1.fc19.x86_64.rpm  graphviz-2.38.0-1.fc19.x86_64.rpm 
+sudo rpm -ivh graphviz-devel-2.38.0-1.fc19.x86_64.rpm
 ```
+
+The latest (devel)  is required to be able to install networkx/pygraphviz
