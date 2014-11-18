@@ -31,12 +31,19 @@ graphviz-plugins-x-2.39.20141118.0545-1.fc19.x86_64.rpm
 ```
 Don't forget the **gd** files to have PNG format. 
 
-Note that you may also need to type (graphviz bug):
+Note that you may also need to type (graphviz bug) if not format are recognised:
 ```bash
 sudo dot -c
 ```
-If you get a message telling y
+finally, you can also install from source the latest version. 
 
-
-
-The latest (devel)  is required to be able to install networkx/pygraphviz
+```bash
+./configure
+make
+make install
+```
+Here the package may be installed in a local directory, in which case you may need to type
+```bash
+export PKG_CONFIG_PATH=$PKG_CONFIG_PATH:/usr/local/lib/pkgconfig/
+```
+before installing pygraphviz from pypi
