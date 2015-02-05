@@ -1,3 +1,13 @@
+From source
+==============
+
+open a terminal, and clone the source:
+
+```
+git clone https://github.com/cellnopt/cellnopt.git
+cd cellnopt
+```
+
 Cellnopt depends on quite a few python packages. Most of them should be installed automatically if you install 
 cellnopt from pypi or manually from the source files using 
 
